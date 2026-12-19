@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailwind Ledger — every ring you thread burns the fuel you need to land</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #173f5f; }
+  #sky { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #status {
+    position: fixed; left: -9999px; top: -9999px;
+    font-family: system-ui, sans-serif;
+  }
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<p id="status">Tailwind Ledger: island mail flight. Press ENTER to fly the sortie. W/S throttle, arrows bank and pitch, SPACE drops cargo.</p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
